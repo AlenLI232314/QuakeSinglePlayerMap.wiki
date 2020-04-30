@@ -7,3 +7,11 @@ Made the first 2d top-down map for the level.
 All the draft thinking and level elements are in the top-down map. 
 
 ![First_draft](https://docs.google.com/drawings/d/e/2PACX-1vRrQuxTji8L1VIWDrBymTM2Tcp1rr9cSkWqBOXDXQhyDr-wwB6wsE0IDXv6TEEf9x8JIV4IHXTkVE79/pub?w=960&h=720)
+
+2020/04/25
+Started to make the map, found that it is too hard to make the Level 1 design same as the 2D top-down map, so I decided to change it a bit.
+Found that once the mao have too much surfaces, the map will crush when try to complie it, the error is "AllocBolck:full".
+
+2020/04/26
+Fixed the error by changing the size of the map, deleted many useless surfaces and empty spaces.
+The problem is caused by the map size, the best way to solve is to delete stuff.
