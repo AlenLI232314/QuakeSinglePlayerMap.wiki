@@ -26,3 +26,13 @@ I decided to cut the map size and redesign the map layout.
 Adding more entities.
 Facing troubles on adding traps decided to make more monster ambushes.
 ![NewLayOut](https://docs.google.com/drawings/d/e/2PACX-1vSqNWW7ZuL5DWLPiW1tgCuy1XOlxm-SIsmHrbeyqN-l37VLkv4CmncLhdTSC4DxaoIaz9nG070TdRCH/pub?w=960&h=720)
+
+2020/05/08
+Many of QA people told me that it was too hard to dodge the attacks from enemies when they are on the little platforms, need to change that.
+The Map needs more supplies for players.
+The Boss fight was not working.
+
+2020/05/09
+Changed the type of the enemies.
+Added more HP pack and bullets.
+Changed the huge monster in the Boss stage.
